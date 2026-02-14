@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Color theme - https://colorhunt.co/palette/124846-->
+    <!-- global vars -->
+    <color name="colorPrimary">#393e46</color>
+    <color name="colorPrimaryDark">#5c636e</color>
+    <color name="colorAccent">#f8b500</color>
+    <color name="colorAccent2">#e52363</color>
+    <color name="colorBackground">#f7f7f7</color>
+    <color name="colorWhite">#f7f7f7</color>
+    <color name="colorMenuIcon">#393e46</color>
+    <color name="colorText">#393e46</color>
+
+    <!-- specific vars -->
+    <color name="bg_child_item_normal_state">#f7f7f7</color>
+    <color name="bg_child_item_sent_state">#805C636E</color>
+    <color name="bg_group_item_normal_state">#f8b500</color>
+    <color name="bg_group_item_normal_pressed_state">#FFD369</color>
+    <color name="bg_group_item_expanded_state">#CC9405</color>
+    <color name="bg_group_item_expanded_pressed_state">#D3A541</color>
+    <color name="bg_swipe_item_neutral">@android:color/transparent</color>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:orientation="vertical">
+
+    <Switch
+        android:id="@+id/settings_switch_notification_song_author_display_order"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="false"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_notification_song_author_display_order_unchecked_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <Switch
+        android:id="@+id/settings_switch_songs_sort_type"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="false"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_songs_sort_type_unchecked_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <Switch
+        android:id="@+id/settings_switch_autosave_songs"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="false"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_autosave_songs_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <Switch
+        android:id="@+id/settings_switch_change_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="true"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_change_sent_songs_background_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <Switch
+        android:id="@+id/settings_switch_auto_collapse"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="true"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_auto_collapse_sent_songs_group_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <Switch
+        android:id="@+id/settings_switch_tap_to_edit"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:checked="false"
+        android:enabled="true"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_switch_tap_to_edit_song_text"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size" />
+
+    <TextView
+        android:id="@+id/settings_about"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/settings_item_height"
+        android:background="@drawable/border_bottom"
+        android:gravity="center_vertical"
+        android:padding="@dimen/settings_item_padding"
+        android:text="@string/settings_about"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/settings_item_text_size"
+        app:fontFamily="monospace" />
+
+</LinearLayout>

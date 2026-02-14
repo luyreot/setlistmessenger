@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/quick_messages_options_menu_toggle_delete_buttons"
+        android:checkable="true"
+        android:checked="false"
+        android:enabled="true"
+        android:icon="@drawable/ic_delete_bin"
+        android:title="@string/menu_item_toggle_delete_buttons_title"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/quick_messages_options_menu_add_quick_message"
+        android:enabled="true"
+        android:icon="@drawable/ic_add"
+        android:title="@string/menu_item_add_title"
+        app:showAsAction="always" />
+
+</menu>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GLOBAL VARS -->
+    <dimen name="global_layout_padding">16dp</dimen>
+    <dimen name="global_text_size">16sp</dimen>
+    <dimen name="global_layout_margin_top_bottom">24dp</dimen>
+
+    <!-- SPECIFIC VARS -->
+    <dimen name="tutorial_text_header_bottom_margin">16dp</dimen>
+    <dimen name="tutorial_text_bottom_margin">32dp</dimen>
+    <dimen name="server_client_btn_height">100dp</dimen>
+    <!-- songlist -->
+    <dimen name="song_list_item_elevation">2dp</dimen>
+    <dimen name="song_list_item_height">64dp</dimen>
+    <dimen name="input_dialog_text_padding_top">10dp</dimen>
+    <dimen name="input_dialog_text_padding">20dp</dimen>
+    <!-- quick messages -->
+    <dimen name="quick_messages_item_height">64dp</dimen>
+    <!-- settings -->
+    <dimen name="settings_item_height">70dp</dimen>
+    <dimen name="settings_item_padding">10dp</dimen>
+    <dimen name="settings_item_text_size">14sp</dimen>
+</resources>

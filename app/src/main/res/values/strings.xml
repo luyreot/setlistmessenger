@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- tutorial text -->
+    <string name="tutorial_text_header_host_join">Host and Join</string>
+    <string name="tutorial_text_header_my_songs">My Songs</string>
+    <string name="tutorial_text_header_quick_messages">Quick Messages</string>
+    <string name="tutorial_text_header_settings">Settings</string>
+
+    <!-- activity & menu strings -->
+    <string name="app_name">Setlist Messenger</string>
+    <string name="pro_version">Pro Version</string>
+    <string name="title_home">@string/app_name</string>
+    <string name="title_server">Host</string>
+    <string name="title_client">Join</string>
+    <string name="title_setlists">My Setlists</string>
+    <string name="title_song_list">My Songs</string>
+    <string name="title_quick_messages">Quick Messages</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- server strings -->
+    <string name="server_start">Start server</string>
+    <string name="server_stop">Stop server</string>
+    <string name="server_client_running">Already connected to another server.</string>
+    <string name="server_offline">Server offline!</string>
+    <string name="server_running">Server running!</string>
+    <string name="server_stopping">Server shutting down…</string>
+    <string name="ip_address">IP Address:&#160;</string>
+    <string name="connected_clients">Connected clients:&#160;</string>
+
+    <!-- client strings -->
+    <string name="server_join">Join server</string>
+    <string name="server_disconnect">Disconnect</string>
+    <string name="client_server_running">Server is running on this device!</string>
+    <string name="client_enter_ip">Enter server IP Address below:</string>
+    <string name="server_looking_for">Looking for server…</string>
+    <string name="client_running">Connected to server!</string>
+    <string name="client_stopping">Disconnecting from server…</string>
+    <string name="server_not_found">Server not found</string>
+
+    <!-- input dialog strings -->
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_close">Close</string>
+    <string name="input_dialog_add_song_title">Add song</string>
+    <string name="input_dialog_edit_song_title">Edit song</string>
+    <string name="input_dialog_add_song_author_hint">Author</string>
+    <string name="input_dialog_add_song_title_hint">Song</string>
+    <string name="input_dialog_add_quick_message_title">Add quick message</string>
+    <string name="input_dialog_add_quick_message_hint">Message</string>
+    <string name="input_dialog_add_setlist_title">Add setlist</string>
+    <string name="input_dialog_add_setlist_hint">Name of setlist</string>
+    <string name="alert_dialog_share_song_list_title">Share song list</string>
+    <string name="alert_dialog_share_song_list_text">Do you want to share your song list?</string>
+    <string name="alert_dialog_license_title">License</string>
+    <string name="alert_dialog_license_loading_text">License text is loading…</string>
+
+    <!-- settings strings -->
+    <string name="settings_switch_notification_song_author_display_order_checked_text">Song notifications shown as Song – Author</string>
+    <string name="settings_switch_notification_song_author_display_order_unchecked_text">Song notifications shown as Author – Song</string>
+    <string name="settings_switch_songs_sort_type_checked_text">Sort song lists by Song Title</string>
+    <string name="settings_switch_songs_sort_type_unchecked_text">Sort song lists by Author Name</string>
+    <string name="settings_switch_autosave_songs_text">Autosave songs from notifications</string>
+    <string name="settings_switch_change_sent_songs_background_text">Change background color of sent songs</string>
+    <string name="settings_switch_auto_collapse_sent_songs_group_text">Collapse group after sending a song</string>
+    <string name="settings_switch_tap_to_edit_song_text">Tap on song item to edit it</string>
+    <string name="settings_about">About</string>
+
+    <!-- shared preferences strings -->
+    <string name="settings_key_notification_song_author_display_order">notification_song_author_display_order</string>
+    <string name="settings_key_song_list_sort_type">song_list_sort_type</string>
+    <string name="settings_key_song_list_autosave_songs">song_list_autosave_songs</string>
+    <string name="settings_key_last_server_ip">last_server_ip</string>
+    <string name="settings_key_change_sent_songs_background">change_sent_songs_background</string>
+    <string name="settings_key_auto_collapse_sent_songs_group">auto_collapse_sent_songs_group</string>
+    <string name="settings_key_tap_to_edit_song">tap_to_edit_song</string>
+
+    <!-- notification vars -->
+    <!-- if wifi not found text is updated, update also the tutorial text -->
+    <string name="wifi_not_available">Connect to Wi-Fi or Mobile Hotspot!</string>
+    <string name="local_wifi_address_not_found">Local IP Address not found</string>
+    <string name="notification_title_server">Server running, tap to stop</string>
+    <string name="notification_text_server">Server IP:&#160;</string>
+    <string name="notification_title_client">Client running, tap to disconnect</string>
+    <string name="notification_text_client">Connected to:&#160;</string>
+    <string name="notification_song_list_received">Received a song list</string>
+    <string name="notification_song_set_list_tap_to_add">Tap to add and overwrite</string>
+
+    <!-- icon strings -->
+    <string name="menu_item_add_title">Add</string>
+    <string name="menu_item_toggle_delete_buttons_title">Toggle delete buttons</string>
+    <string name="menu_item_share_title">Share</string>
+    <string name="menu_item_reset_sent_songs_title">Reset sent songs</string>
+
+    <!-- Menu open/close strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- fragment tag strings -->
+    <string name="fragment_server_tag">fServer</string>
+    <string name="fragment_client_tag">fClient</string>
+    <string name="fragment_setlists_tag">fSetlists</string>
+    <string name="fragment_song_list_tag">fSongList</string>
+    <string name="fragment_quick_messages_tag">fQuickMessages</string>
+    <string name="fragment_settings_tag">fSettings</string>
+
+    <!-- escape white space - &#160; -->
+</resources>

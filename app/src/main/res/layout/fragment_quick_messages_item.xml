@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/commonListItemStyle"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/quick_messages_item_height"
+    android:background="@color/colorBackground"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/fragment_quick_messages_item_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="top|left"
+        android:background="@drawable/border_bottom"
+        android:gravity="center_vertical|left"
+        android:paddingLeft="8dp"
+        android:textColor="@color/colorText"
+        android:textSize="@dimen/global_text_size"
+        app:fontFamily="monospace" />
+
+    <ImageButton
+        android:id="@+id/fragment_quick_messages_item_button_delete_message"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_vertical|right"
+        android:clickable="true"
+        android:padding="0dp"
+        android:src="@drawable/ic_delete_x"
+        android:visibility="invisible"
+        tools:ignore="SpUsage" />
+
+</FrameLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:padding="@dimen/global_layout_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
+
+        <Button
+            android:id="@+id/fragment_server_button"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/server_client_btn_height"
+            android:background="@drawable/button_round"
+            android:enabled="false"
+            android:text="@string/server_start"
+            app:fontFamily="monospace" />
+
+        <TextView
+            android:id="@+id/fragment_server_status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/global_layout_margin_top_bottom"
+            android:text="@string/server_offline"
+            android:textSize="@dimen/global_text_size"
+            android:visibility="invisible"
+            app:fontFamily="monospace" />
+
+        <TextView
+            android:id="@+id/fragment_server_ip_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/global_layout_margin_top_bottom"
+            android:textSize="@dimen/global_text_size"
+            android:visibility="invisible"
+            app:fontFamily="monospace" />
+
+        <TextView
+            android:id="@+id/fragment_server_connected_clients_status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/global_layout_margin_top_bottom"
+            android:textSize="@dimen/global_text_size"
+            android:visibility="invisible"
+            app:fontFamily="monospace" />
+
+    </LinearLayout>
+
+</RelativeLayout>

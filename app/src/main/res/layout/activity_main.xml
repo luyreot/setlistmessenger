@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:fitsSystemWindows="true"
+    tools:context=".main.MainActivity"
+    tools:openDrawer="start">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <android.support.v7.widget.Toolbar
+            android:id="@+id/activity_main_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Dark" />
+
+        <FrameLayout
+            android:id="@+id/activity_main_fragment_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:ignore="UselessParent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/global_layout_padding">
+
+                    <TextView
+                        style="?android:attr/listSeparatorTextViewStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_header_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="center_horizontal"
+                        android:lineSpacingMultiplier="1.2"
+                        android:text="@string/tutorial_text_header_host_join"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/tutorial_text_host_join"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="start"
+                        android:lineSpacingMultiplier="1.2"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        style="?android:attr/listSeparatorTextViewStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_header_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="center_horizontal"
+                        android:lineSpacingMultiplier="1.2"
+                        android:text="@string/tutorial_text_header_my_songs"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/tutorial_text_my_songs"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="start"
+                        android:lineSpacingMultiplier="1.2"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        style="?android:attr/listSeparatorTextViewStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_header_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="center_horizontal"
+                        android:lineSpacingMultiplier="1.2"
+                        android:text="@string/tutorial_text_header_quick_messages"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/tutorial_text_quick_messages"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="start"
+                        android:lineSpacingMultiplier="1.2"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        style="?android:attr/listSeparatorTextViewStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/tutorial_text_header_bottom_margin"
+                        android:alpha=".4"
+                        android:gravity="center_horizontal"
+                        android:lineSpacingMultiplier="1.2"
+                        android:text="@string/tutorial_text_header_settings"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/tutorial_text_settings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:alpha=".4"
+                        android:gravity="start"
+                        android:lineSpacingMultiplier="1.2"
+                        android:textColor="@color/colorText"
+                        android:textSize="@dimen/global_text_size"
+                        app:fontFamily="monospace" />
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <android.support.design.widget.NavigationView
+        android:id="@+id/activity_main_nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/drawer_menu_header"
+        app:menu="@menu/drawer_menu" />
+
+</android.support.v4.widget.DrawerLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="none">
+        <item
+            android:id="@+id/drawer_menu_nav_server"
+            android:icon="@drawable/ic_server"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_server"
+            tools:ignore="UnusedAttribute" />
+        <item
+            android:id="@+id/drawer_menu_nav_client"
+            android:icon="@drawable/ic_client"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_client"
+            tools:ignore="UnusedAttribute" />
+        <item
+            android:id="@+id/drawer_menu_nav_setlists"
+            android:icon="@drawable/ic_setlists"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_setlists"
+            tools:ignore="UnusedAttribute" />
+        <item
+            android:id="@+id/drawer_menu_nav_song_list"
+            android:icon="@drawable/ic_song_list"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_song_list"
+            tools:ignore="UnusedAttribute" />
+        <item
+            android:id="@+id/drawer_menu_nav_quick_messages"
+            android:icon="@drawable/ic_quick_messages"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_quick_messages"
+            tools:ignore="UnusedAttribute" />
+        <item
+            android:id="@+id/drawer_menu_nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:iconTint="@color/colorMenuIcon"
+            android:title="@string/title_settings"
+            tools:ignore="UnusedAttribute" />
+    </group>
+
+</menu>
